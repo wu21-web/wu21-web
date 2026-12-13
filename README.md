@@ -13,7 +13,7 @@
 
 *   🎀 I'm **wu21-web**, an amateur developer.
 *   📍 Currently living in **China**.
-*   ♀ **Femboy** & anime lover.
+*   ♀ Femboy & anime lover.
 
 ---
 
